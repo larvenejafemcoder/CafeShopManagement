@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Admin\\Desktop\\NhomCShapQuanLyQuanCAFE\\SolutQLQuanCafe\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{89F60FD6-7D8A-4A44-896D-4DF0A1DA5326}|ProjectQLQuanCafe\\ProjectQLQuanCafe.csproj|c:\\users\\admin\\desktop\\nhomcshapquanlyquancafe\\solutqlquancafe\\projectqlquancafe\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{89F60FD6-7D8A-4A44-896D-4DF0A1DA5326}|ProjectQLQuanCafe\\ProjectQLQuanCafe.csproj|solutionrelative:projectqlquancafe\\dal\\dataprovider.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{89F60FD6-7D8A-4A44-896D-4DF0A1DA5326}|ProjectQLQuanCafe\\ProjectQLQuanCafe.csproj|c:\\users\\admin\\desktop\\nhomcshapquanlyquancafe\\solutqlquancafe\\projectqlquancafe\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{89F60FD6-7D8A-4A44-896D-4DF0A1DA5326}|ProjectQLQuanCafe\\ProjectQLQuanCafe.csproj|solutionrelative:projectqlquancafe\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DataProvider.cs",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\NhomCShapQuanLyQuanCAFE\\SolutQLQuanCafe\\ProjectQLQuanCafe\\DAL\\DataProvider.cs",
+              "RelativeDocumentMoniker": "ProjectQLQuanCafe\\DAL\\DataProvider.cs",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\NhomCShapQuanLyQuanCAFE\\SolutQLQuanCafe\\ProjectQLQuanCafe\\DAL\\DataProvider.cs",
+              "RelativeToolTip": "ProjectQLQuanCafe\\DAL\\DataProvider.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAgwDwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-03T09:45:01.558Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "App.config",
+              "DocumentMoniker": "C:\\Users\\Admin\\Desktop\\NhomCShapQuanLyQuanCAFE\\SolutQLQuanCafe\\ProjectQLQuanCafe\\App.config",
+              "RelativeDocumentMoniker": "ProjectQLQuanCafe\\App.config",
+              "ToolTip": "C:\\Users\\Admin\\Desktop\\NhomCShapQuanLyQuanCAFE\\SolutQLQuanCafe\\ProjectQLQuanCafe\\App.config",
+              "RelativeToolTip": "ProjectQLQuanCafe\\App.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-12-03T09:44:55.656Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
